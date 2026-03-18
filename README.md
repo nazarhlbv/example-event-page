@@ -24,11 +24,3 @@ This landing page goes beyond static layouts, incorporating interactive elements
 * **Vanilla JavaScript (ES6+):** * DOM Manipulation and Event Delegation.
   * Intersection Observer API for scroll-triggered reveal animations.
   * `setInterval` for accurate time calculations.
-
-## 🚀 How to Run Locally
-
-This project is built with clean, zero-dependency code. No `npm install` or build steps are required.
-
-1. Clone this repository:
-   ```bash
-   git clone [https://github.com/your-username/tech-summit.git](https://github.com/your-username/tech-summit.git)
